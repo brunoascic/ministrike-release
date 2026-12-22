@@ -302,6 +302,22 @@ you reach ledges that a normal jump doesn't.
 Bullets reach across every map; the damage falls off with distance (a little for rifles and the AWP, a lot for the
 pistols, the MP9 and especially the Nova, whose pellets only scratch from far away).
 
+**Shooting through cover:** bullets go through thin cover and lose damage on the way; thick walls stop them. What
+counts is the way through the cover (longer at an angle), its material and your weapon; several walls add up. Damage
+left behind typical cover, shooting straight at it (– = stopped):
+
+| Weapon | gets through concrete, brick, metal | behind a crate (1.2 m) | behind a plaster wall (0.4 m) | behind 0.6 m of brick or metal |
+|---|---|---|---|---|
+| AWP | up to 0.85 m | 60 % | 67 % | 33 % |
+| AK-47 | up to 0.57 m | 40 % | 50 % | – |
+| M4A4, Desert Eagle | up to 0.47 m | 28 % | 40 % | – |
+| MP9 | up to 0.33 m | – | 14 % | – |
+| USP-S | up to 0.23 m | – | – | – |
+| Nova (per pellet) | up to 0.14 m | – | – | – |
+
+Wood and crates hold back 30 % of what concrete does, plaster 75 %. Walls of 1 m, like the outer walls of the maps,
+stop everything. Knives, grenade blasts and flashes don't go through walls.
+
 Choose your weapons and up to **two grenades of different kinds** (HE, flashbang, smoke, molotov) in the **loadout**
 menu (B). Changes apply at once during freeze time or right after spawning, otherwise on the next spawn. You get them
 once per round (per life in deathmatch); 4 takes the first one out, 4 again (or the mouse wheel) switches to the other.
@@ -734,7 +750,8 @@ different skins).
 - No anti-cheat beyond the server being in charge and the input rate limit.
 - Stats are kept per server, and so is what you win on a community server (your official skins and coins come
   along, see [Accounts](#accounts)).
-- Collision uses boxes only (stairs but no ramps); bullets don't go through walls.
+- Collision uses boxes only (stairs but no ramps). Bullets go through thin cover in a straight line: no ricochets,
+  and they don't go through players.
 - The game needs Windows with Direct3D 11; the server and bot run on Windows and Linux.
 - The Windows programs are not code-signed, so antivirus software may warn about them (see
   [Get the game](#get-the-game)).
