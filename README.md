@@ -134,7 +134,8 @@ password. **Servers** goes back to the server list. **Create room** lets you pic
 - **bots** (computer players) and how good they are: Easy, Normal or Hard
 
 The player who creates a room owns it and can use chat commands: `/map <name>`, `/restart`, `/kick <name>`
-(the exact name, or a beginning that fits only one player), `/maps`. Everyone can use `/team` and `/help`. Rooms
+(the exact name, or a beginning that fits only one player), `/vote on` and `/vote off` for the
+[map vote](#game-modes) after a match. Everyone can use `/team`, `/vote <1-3>`, `/maps` and `/help`. Rooms
 close when the last person leaves (bots don't keep a room open; permanent rooms from the server config stay).
 
 **Lost connection:** when your connection drops during a match (or the game crashes), your place is kept for
@@ -462,6 +463,17 @@ it, or switch it off in the settings (*Match end animation*). It runs on each cl
 game.
 
 ![Match end scene: a foot on the loser's back](docs/screenshots/round_end.jpg)
+
+**Map vote:** while the winner is shown, everybody can choose the next map from three: two other maps, which take
+turns so that all of them come up, and the one just played. Press **1**, **2** or **3** (or type `/vote <1-3>` in the
+chat); you can change your vote until the time is up. The colored marks show who voted for what.
+
+- The map with the most votes is played next; a tie is drawn at random. If nobody votes, the map stays.
+- The vote takes 12 seconds, or less once everybody has voted. Bots don't vote.
+- The room owner can switch it off and on with `/vote off` and `/vote on`, and still change the map any time with
+  `/map <name>`.
+
+![Map vote after a match](docs/screenshots/map_vote.jpg)
 
 **Killcam:** when another player kills you, the last seconds are replayed through the killer's eyes, with their
 weapon in hand, their scope when they aimed through one, and the moment of the kill in slow motion. The bottom bar
