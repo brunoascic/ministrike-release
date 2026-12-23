@@ -9,6 +9,8 @@ and play: duels, team rounds or deathmatch, with CS2-style movement, spray patte
 - **One Mini Strike account:** log in once, then every server lets you in by itself (like Steam in CS2). Coins,
   skins, stats and your settings (sensitivity, crosshair, ...) are kept with it. LAN games work without one.
 - **LAN:** play with people on the same network without any server; one player hosts from the game.
+- **Practice range:** train alone against moving targets, with unlimited grenades that show where they will land and
+  a display of the spray pattern.
 - **Gameplay:** 8 weapons including a knife, 4 grenades (HE, flashbang, smoke, molotov), 6 maps, 7 game modes
   (among them bomb defusal and gun game), 17 modifiers,
   10 character skins and 18 weapon skins you win from cases.
@@ -30,8 +32,8 @@ built into the exe.
 ## Contents
 
 - [Playing](#playing): [get the game](#get-the-game) · [log in](#log-in) · [main menu](#main-menu) ·
-  [rooms](#rooms) · [LAN games](#lan-games) · [controls](#controls) · [console](#console) ·
-  [video settings](#video-settings) ·
+  [rooms](#rooms) · [LAN games](#lan-games) · [practice range](#practice-range) ·
+  [controls](#controls) · [console](#console) · [video settings](#video-settings) ·
   [virus warning](#windows-says-the-game-is-a-virus)
 - [Gameplay](#gameplay): [movement](#movement-and-crouching) · [accuracy](#accuracy-and-spray) ·
   [weapons and grenades](#weapons-and-grenades) · [maps](#maps) · [modes](#game-modes) · [modifiers](#modifiers) ·
@@ -116,6 +118,7 @@ line in the file and connect again.
 |---|---|
 | **Play online** | the server list (official and community servers), then the rooms of the one you pick |
 | **LAN game** | host or join a game on your local network (logs you out of the server while you play) |
+| **Practice** | the [practice range](#practice-range): train alone, no server and no account needed |
 | **Skins & cases** | your skins; open cases with the coins you earn |
 | **Profile** | your stats: kills, deaths, K/D, headshots, wins, time played... |
 | **Settings** | tabs for game (mouse sensitivity on the CS scale, FOV, HUD), controls ([your own keys](#controls)), video, audio (volume per category) and the crosshair editor |
@@ -185,6 +188,31 @@ For playing with people next to you (home, office, LAN party). No server and no 
 
 The first time you host, Windows asks whether Mini Strike may use the network: allow it for **private
 networks**. Everybody plays as a guest, nothing is saved. When the host leaves, the game ends for everyone.
+
+## Practice range
+
+Train alone on any map: click **Practice** in the main menu, choose the map, the number of targets and how they
+move, then **Start**. It needs no server and no account, nobody else can join, and nothing you do there counts for
+your stats or coins.
+
+![A grenade path in the practice range](docs/screenshots/practice_grenade.jpg)
+
+- **Targets:** 0 to 8, *standing*, *strafing* or *running*. They never shoot. They appear 8 to 30 m away where you can
+  see them, and 1.5 seconds after one is down it is back somewhere else. The top left corner counts your hits,
+  headshots and targets down.
+- **Unlimited grenades:** with a grenade in your hand you see the path of a throw (left mouse button) and of a lob
+  (right mouse button), how far away it goes off and how far it reaches (a circle on the ground). The last three
+  grenades you threw keep their path for 20 seconds. Your own grenades and fire don't hurt you.
+- **Spray patterns:** for the AK-47, M4A4 and MP9 a panel shows the weapon's pattern (white) and your bullets (orange).
+  While you spray, a green dot shows where the crosshair has to go; the control percentage says how much of the
+  recoil you took away.
+- **Ammo:** you still reload, but the spare ammo never runs out. **B** changes your weapons at any time.
+
+![Spray pattern in the practice range](docs/screenshots/practice_spray.jpg)
+
+Esc changes the targets, switches the paths and the spray display on and off, clears smoke and fire, or starts over.
+The same works in the chat: `/targets 5`, `/targets standing` (or `strafing`, `running`), `/clear`, `/map <name>`,
+`/restart`.
 
 ## Controls
 
