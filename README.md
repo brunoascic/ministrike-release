@@ -242,7 +242,7 @@ scroll.
 | `connect <address>`, `retry`, `disconnect`, `logout` | server connection |
 | `say <text>`, `team` | chat, switch team |
 | `equip <skin>` | wear a skin you own: `equip Dragon Lore`, `equip AK-47 \| Red Stripe`, `equip awp default` |
-| `sensitivity`, `fov`, `volume` (and `volume_weapons`, `volume_effects`, `volume_footsteps`, `volume_weather`, `volume_interface`, `volume_music`), `vsync`, `fullscreen`, `net_graph`, `show_fps`, `show_ping`, `killcam`, `hitboxes` | settings (no value: show the current one) |
+| `sensitivity`, `fov`, `volume` (and `volume_weapons`, `volume_effects`, `volume_footsteps`, `volume_weather`, `volume_interface`, `volume_music`), `vsync`, `fullscreen`, `net_graph`, `show_fps`, `show_ping`, `minimap` (0 off, 1 turning, 2 whole map), `killcam`, `hitboxes` | settings (no value: show the current one) |
 | `players`, `rooms`, `top` | from the server: who is online, the rooms, the best players |
 | `clear`, `quit` | clear the console, close the game |
 
@@ -481,6 +481,17 @@ magazine when they reload (the shotgun shell by shell), slash and stab with the 
 the shoulder. The head stays where its hitbox is in all of it.
 
 ![Running, crouching and jumping, a fall onto the back](docs/screenshots/animations.jpg)
+
+**Minimap:** in the top right corner, in every mode, with the kill feed under it. You are the white marker, your
+living teammates have the team color, and each marker points where its player looks. An enemy is a red diamond while
+you or a living teammate can see them: in the field of view, with no wall or smoke in between. It then fades out
+within 1.5 seconds where they were seen last. In free-for-all modes only your own eyes count. Bomb defusal adds the
+sites A and B, a black dot on the teammate with the bomb, the dropped bomb (attackers only) and the planted bomb
+(everybody). Your team's [pings](#pings) are on it too. Whatever is too far away sits on the edge in its direction.
+*Settings → Game → Minimap* chooses *Turns with you* (what is in front of you is up, about 30 m ahead), *Whole map*
+(it never turns) or *Off*; the choice is saved with your account.
+
+![Minimap](docs/screenshots/minimap.jpg)
 
 **FPS and ping:** a small readout in the top left corner, each can be switched off in the settings (*Show FPS*,
 *Show ping*). The net graph (F8) shows both along with more network details.
