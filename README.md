@@ -137,6 +137,16 @@ The player who creates a room owns it and can use chat commands: `/map <name>`, 
 (the exact name, or a beginning that fits only one player), `/maps`. Everyone can use `/team` and `/help`. Rooms
 close when the last person leaves (bots don't keep a room open; permanent rooms from the server config stay).
 
+**Lost connection:** when your connection drops during a match (or the game crashes), your place is kept for
+**2 minutes** with your team, score, money and weapons.
+
+- The game reconnects by itself and puts you back into the match. Esc cancels that.
+- After a crash or a restart, log in and open the same server: the room shows **Rejoin your match**. Rooms with a
+  password don't ask for it again. Guests only get their place back while the game stays open.
+- In modes with rounds you play again from the next round on. If you were alive, you still have your weapons and armor.
+- If nobody else is left on your side, the current round is played to its end and the match then waits for you.
+- Leaving the room or the server yourself, or being kicked, gives up the place.
+
 **Bots** work in online rooms and in LAN games alike. The room owner changes them during the game in the Esc
 menu (**-** / **+** and the difficulty) or with chat commands:
 
