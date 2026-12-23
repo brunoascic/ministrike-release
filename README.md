@@ -557,7 +557,16 @@ Random weapons (the same random loadout for everybody each round) · Friendly fi
   | Covert (red) | AWP Dragon Fire, AK-47 Neon Serpent, M4A4 Inferno |
   | Gold | Knife Fade, Knife Crimson Web |
 
-- A skin you already own gives coins back (25 to 1500, depending on rarity).
+- A skin you already own is kept as a **spare copy** (up to 99 of each). Spare copies are for the **Trade up** tab of
+  the skins screen, or you sell them there (or right after the case) for coins: Mil-Spec 25, Restricted 60,
+  Classified 200, Covert 600, Gold 1500.
+- **Trade up:** put in **5 spare copies of one rarity** and get one random skin of the next rarity, up to Gold.
+  Character and weapon skins can be mixed: every copy is one ticket for its own case (3 character skins and 2 weapon
+  skins give a character skin 3 times out of 5), and the screen shows the chance of every skin before you trade. Only
+  spare copies are used, never the skins you own.
+
+  ![Trade up](docs/screenshots/trade_up.jpg)
+
 - Double-click a skin or press **Equip** to wear it; weapon skins are equipped per weapon (one skin for your AK,
   another for your AWP), the weapon filter also lists the default finish to go back to. Everyone in your room
   sees your character skin and the skin of the weapon in your hand; team-colored patches on the chest, the back and
@@ -785,7 +794,7 @@ not protected by a password).
 | `closeroom <id>`, `account <name>`, `staff`, `status` | moderator | close a room, show an account, list the staff, server overview |
 | `ipban <ip\|name> [time] [reason]` | admin | ban an IP address (any length) |
 | `givecoins <name> <n>`, `setcoins <name> <n>` | admin | add / take (`-50`) / set coins |
-| `giveskin <name> <skin\|all>`, `takeskin <name> <skin\|all>` | admin | skins by name (`dragon lore`) or number |
+| `giveskin <name> <skin\|all>`, `takeskin <name> <skin\|all>` | admin | skins by name (`dragon lore`) or number; giving a skin the player owns adds a spare copy, taking one takes its spare copies too |
 | `setrole <name> <user\|moderator>` | admin | make or remove moderators |
 | `accounts` | admin | number of accounts |
 | `setrole <name> admin\|owner`, `delaccount <name>`, `reload`, `quit` | owner | make admins and owners, delete an account, reload the roles file, stop. The server console is always owner; `setrole <name> owner` gives someone the same rights in the game |
