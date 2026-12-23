@@ -154,11 +154,16 @@ menu (**-** / **+** and the difficulty) or with chat commands:
 |---|---|
 | `/bot add [n]` | add one bot (or n) |
 | `/bot remove [n\|all]` | remove one bot (or n, or all); `/kick BOT Anna` removes a certain one |
-| `/bot easy`, `/bot normal`, `/bot hard` | how well they aim, react and control the recoil |
+| `/bot easy`, `/bot normal`, `/bot hard` | how well they aim, react, control the recoil and use grenades |
 | `/bot` | how many there are |
 
 - Bots run on the server as part of the room: they move, aim, spray (pulling down against the recoil), scope
   with the AWP, reload and walk around the map looking for enemies, with the same rules as people.
+- Bots use grenades, wherever the mode allows them: an HE grenade, a flashbang or a molotov at the place where an enemy
+  went out of sight, a smoke when they are hurt. In bomb defusal they smoke the site, flash it and burn out its corners
+  before they go in, and smoke the planted bomb to defuse it. Easy bots carry one at most and throw it roughly, Normal
+  ones do better, Hard ones carry two and look away from their own flashbang. With money they have to buy them.
+- Bots are blinded by flashbangs like people, don't see through smoke and walk around fires.
 - A room full of bots still lets people in: a bot leaves for everyone who joins. The lobby shows them as
   "+2 bots" next to the players.
 - Kills of bots give no coins and don't count in your account stats, and a match won with only bots against
