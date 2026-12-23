@@ -11,8 +11,8 @@ and play: duels, team rounds or deathmatch, with CS2-style movement, spray patte
 - **LAN:** play with people on the same network without any server; one player hosts from the game.
 - **Practice range:** train alone against moving targets, with unlimited grenades that show where they will land and
   a display of the spray pattern.
-- **Gameplay:** 8 weapons including a knife, 4 grenades (HE, flashbang, smoke, molotov), 6 maps, 7 game modes
-  (among them bomb defusal and gun game), 17 modifiers,
+- **Gameplay:** 8 weapons including a knife, 4 grenades (HE, flashbang, smoke, molotov), 6 maps, 8 game modes
+  (among them bomb defusal, gun game and waves of zombies), 17 modifiers,
   10 character skins and 18 weapon skins you win from cases.
 
 The game runs on Windows (Direct3D 11). The server runs on Linux or Windows. The only external code in the game is
@@ -477,6 +477,27 @@ The HUD shows what's left next to your health.
   needs one). Whoever is killed with a knife goes down one level. The first knife kill on the last level wins the
   match; when the time runs out, the highest level wins. No grenades, no loadout, the weapon modifiers don't apply.
   The HUD shows the level, the kills on it and the next weapon, the scoreboard everybody's level.
+- **Zombies:** up to 10 players fight together against waves of zombies that keep getting bigger, tougher and
+  faster. One player is enough to start, bots can fill the team. There are three kinds:
+
+  | | Health (wave 1) | Speed | Damage | Kill pays | From |
+  |---|---|---|---|---|---|
+  | Walker | 100 | 3.4 m/s | 15 | $100 | wave 1 |
+  | Runner | 65 | 5.2 m/s | 12 | $125 | wave 3 |
+  | Brute | 700 | 2.9 m/s | 45 | $500 | wave 5, many more in every 5th wave |
+
+  Every wave adds 8% health and 3% damage, more players bring more zombies, and the room's difficulty (easy, normal,
+  hard) makes them weaker or stronger. In the break before each wave (5 to 60 seconds, set by the room) nobody is
+  frozen and you buy with **B**: everybody starts with $800, kills pay, and a survived wave pays everybody $1550 and $150
+  more after each one. Survivors get their full health back and keep their weapons, and spare ammo never runs out. Who
+  dies watches the others and comes back in the next break, without their weapons. The match is lost when nobody is
+  left, and won when all waves (10 unless the room says otherwise) are survived. Zombies jump onto crates and drop from
+  ledges to get to you; flashbangs stop them, fire and HE grenades hurt them. The HUD shows the wave, how many zombies are
+  left and who still stands; the last three are always on the minimap. Whoever joins later gets extra money for the
+  waves so far. Winning with at least 2 players and 10 waves counts as a match win for the account; zombie kills
+  don't count for its stats or coins.
+
+![Zombies: too close](docs/screenshots/zombies.jpg)
 
 In every mode the game goes on for a moment after the deciding kill (or the bomb), like in CS: 2.5 seconds before
 the round ends, 3 seconds before the winner of the match is shown.
@@ -877,6 +898,7 @@ rifle on a gun range and of real magazine changes. They were collected with thei
 [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks) pack. The menu and case opening sounds are from
 [Red Eclipse](https://www.redeclipse.net) (CC BY-SA 4.0). `sound-credits/CREDITS.md` in the game zip lists the author, license
 and link of every file; the licenses cover the sound files, not the rest of the game. Only the ringing ears after a
-flashbang, the smoke, molotov, fire, bomb and ping sounds and the gun game level up are synthesized.
+flashbang, the smoke, molotov, fire, bomb and ping sounds, the gun game level up and the voices of the zombies are
+synthesized.
 
 The licenses of the code and assets from other people that come with the game are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md); the game itself: [LICENSE.txt](LICENSE.txt).
