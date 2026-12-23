@@ -98,7 +98,7 @@ game fetches a ticket from the official server for it), you never type your pass
   plays with their account (no guests).
 - **Profile:** **Change password** and **Log out other PCs** end the login on every other PC (they have to log in
   again); **Log out** ends it on this one.
-- Your settings (mouse, crosshair, HUD, loadout, volumes) are saved with the account and follow you to every PC;
+- Your settings (mouse, keys, crosshair, HUD, loadout, volumes) are saved with the account and follow you to every PC;
   the video settings stay on each PC. Whatever was changed last wins (also changes made offline).
 
 ![The server list](docs/screenshots/servers.jpg)
@@ -118,7 +118,7 @@ line in the file and connect again.
 | **LAN game** | host or join a game on your local network (logs you out of the server while you play) |
 | **Skins & cases** | your skins; open cases with the coins you earn |
 | **Profile** | your stats: kills, deaths, K/D, headshots, wins, time played... |
-| **Settings** | tabs for game (mouse sensitivity on the CS scale, FOV, HUD), video, audio (volume per category) and the crosshair editor |
+| **Settings** | tabs for game (mouse sensitivity on the CS scale, FOV, HUD), controls ([your own keys](#controls)), video, audio (volume per category) and the crosshair editor |
 | **Log out** | back to the login screen (and forget "remember me") |
 
 Clicking your name in the top left also opens the profile.
@@ -171,6 +171,16 @@ The first time you host, Windows asks whether Mini Strike may use the network: a
 networks**. Everybody plays as a guest, nothing is saved. When the host leaves, the game ends for everyone.
 
 ## Controls
+
+Every key for playing can be changed under **Settings → Controls**, in the main menu or during a match (*Esc →
+Settings*). Each action has two keys: click one and press the new key, mouse button or wheel direction; a right click
+clears it, *Default keys* brings back the ones below. A key does one thing only, so the action that had it before loses
+it (actions without a key are red). Esc, F1, F5 to F8, F11 and the console key are fixed. The hints in the game show
+your keys, and your keys are saved with your account.
+
+![Controls](docs/screenshots/controls.jpg)
+
+The default keys:
 
 | Key | Action |
 |---|---|
@@ -526,7 +536,7 @@ you in - nothing to type.
   else.
 - **No guests online:** dedicated servers let only Mini Strike accounts in (`guests = off` by default); guests are
   for LAN games.
-- **Settings with the account:** sensitivity, crosshair, HUD, loadout and volumes are saved on the official server
+- **Settings with the account:** sensitivity, keys, crosshair, HUD, loadout and volumes are saved on the official server
   (`SETTINGS_REQ`), with the time they changed; the newest wins.
 
 - Each community server keeps what happens there in its own `accounts.db`. By default you also wear your skins
