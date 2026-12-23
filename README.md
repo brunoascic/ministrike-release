@@ -209,11 +209,25 @@ The default keys:
 | B | loadout (pick weapons and grenades) |
 | Tab | scoreboard |
 | T or Enter | chat (`/help` for commands) |
+| Middle mouse or X | [ping](#pings): mark a spot or an enemy for your team |
 | M | switch team |
 | Esc | menu (resume, loadout, team, settings, leave room, server list) |
 | F11 or Alt+Enter | window ↔ fullscreen (the mode chosen under Settings → Video) |
 | F8 | net graph (F5/F6 simulate lag and packet loss, F7 shows hitboxes) |
 | F1, ~ or ^ | [console](#console) |
+
+### Pings
+
+Aim at something and press the **middle mouse button** (or X) to show it to your team, in every team mode and also
+during the freeze time:
+
+- **A spot:** a diamond in your team's color for 6 seconds.
+- **An enemy:** a red **!** for 4 seconds, where they stood when you pinged. It doesn't follow them. You have to see
+  the enemy (not through walls or smoke), but close to them is good enough.
+
+Teammates hear a ping and see your name and how far away it is. If it is out of their view, it waits at the edge of the
+screen on that side. The other team notices nothing. Each player has one ping at a time, a new one replaces it; you can
+send 3 quickly, then one every 2 seconds. Dead players see pings but can't send any.
 
 ## Console
 
@@ -787,6 +801,6 @@ rifle on a gun range and of real magazine changes. They were collected with thei
 [CC-Sounds](https://github.com/Fris0uman/CDDA-Soundpacks) pack. The menu and case opening sounds are from
 [Red Eclipse](https://www.redeclipse.net) (CC BY-SA 4.0). `sound-credits/CREDITS.md` in the game zip lists the author, license
 and link of every file; the licenses cover the sound files, not the rest of the game. Only the ringing ears after a
-flashbang, the smoke, molotov, fire and bomb sounds and the gun game level up are synthesized.
+flashbang, the smoke, molotov, fire, bomb and ping sounds and the gun game level up are synthesized.
 
 The licenses of the code and assets from other people that come with the game are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md); the game itself: [LICENSE.txt](LICENSE.txt).
