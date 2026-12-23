@@ -213,7 +213,7 @@ The default keys:
 | G | drop the weapon (or grenade) in your hand |
 | E | pick up the weapon you look at (swaps it for yours) · bomb defusal: hold to plant / defuse |
 | B | loadout (pick weapons and grenades) |
-| Tab | scoreboard |
+| Tab | scoreboard (kills, deaths, assists, MVPs, ping) |
 | T or Enter | chat (`/help` for commands) |
 | Middle mouse or X | [ping](#pings): mark a spot or an enemy for your team |
 | M | switch team |
@@ -480,6 +480,17 @@ weapon in hand, their scope when they aimed through one, and the moment of the k
 shows who got you, with what, whether it was a headshot and how much health the killer has left. It is long in a
 round of Elimination (you stay dead) and short where you respawn soon. Press Space to skip it, or switch it off in the
 settings (*Killcam*). The client records what it showed anyway, so the killcam costs no bandwidth.
+
+**Damage report:** when you die, a small table on the left shows what you did to everybody in that life and what they
+did to you: "84 in 3" is 84 damage in 3 hits, KILL marks who died, and your killer is at the top. It stays until 4 seconds after
+your respawn and also counts what your grenades and fires still do after your death. The [console](#console) (F1) keeps
+it as sentences: "You hit Anna 3 times for 84".
+
+**Assists and MVP:** whoever takes at least 40 % of an enemy's health in one life gets an assist when somebody else
+gets the kill (one per kill, for the most damage). The kill feed shows it as "Anna + Ben". At the end of a round the
+game names the MVP, the best player of the winning team: whoever defused the bomb or planted the one that exploded,
+otherwise the most kills, then the most damage. In Team deathmatch it is the best one of the match, and a team of one has
+none. The scoreboard (Tab) counts assists and MVPs.
 
 **Dying:** a killed player's knees give way, the upper body sags and the weapon slips out of the hands, then the
 body turns and falls away from the shot: onto its back when it was hit from the front or the side, onto its front
